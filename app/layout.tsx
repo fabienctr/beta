@@ -1,12 +1,9 @@
 import type { Metadata } from 'next'
-import { GeistSans } from 'geist/font/sans'
-import { GeistMono } from 'geist/font/mono'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.dev',
+  title: 'Nexus Studio — Premium Web Design Agency',
+  description: 'We build high-converting websites for modern brands. Design, development, and growth-focused experiences powered by cutting-edge technology.',
 }
 
 export default function RootLayout({
@@ -17,15 +14,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <style>{`
-html {
-  font-family: ${GeistSans.style.fontFamily};
-  --font-sans: ${GeistSans.variable};
-  --font-mono: ${GeistMono.variable};
-}
-        `}</style>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900&display=swap"
+          rel="stylesheet"
+        />
       </head>
-      <body>{children}</body>
+      <body style={{ fontFamily: "'Inter', system-ui, sans-serif" }}>{children}</body>
     </html>
   )
 }
